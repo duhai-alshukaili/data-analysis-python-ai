@@ -1,0 +1,2 @@
+Log_ID,Date_Time,AI_Tool,Research_Phase,Exact_Prompt,AI_Output_Summary,Verification_Steps,Action_Taken
+LOG-001,2026-07-17 11:05,Claude 3.5 Sonnet,Lit Review,"Summarize the methodology of...","AI provided 3 themes...","Checked primary PDF sources","Rewrote paragraph 2"

@@ -34,6 +34,8 @@ Inside each day folder you will find:
 - `code/` : complete `.py` and `.ipynb` files that accompany the slides and labs
 - `data/` : datasets used that day, with source and citation details
 
+Inside `Day1_Python_Foundations_and_AI_Coding` a folder named `AI Interaction Logs` provides several examples of logs that can bes used to log your work with AI tools. These logs can be useful if you want to document how to work with AI tools while assuming full command of the research idea. 
+
 Material for later days may be added or updated during the week, so please refresh the folder each morning.
 
 ---
