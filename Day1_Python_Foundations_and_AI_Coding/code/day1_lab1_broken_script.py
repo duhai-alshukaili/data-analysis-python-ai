@@ -18,15 +18,14 @@ What the script SHOULD do when fixed:
   4. Print a short report.
 
 Expected output (when fixed):
-  Number of bills analyzed: 12
-  Bills above 15 USD: 8
-  Average bill: 17.93 USD
-  Largest bill: 26.88 USD
+#   Bills above 15 USD: 8
+#   Average bill: 19.41 USD
+#   Largest bill: 35.26 USD
 """
 
 # Twelve real bill amounts (USD) from the tips dataset
 bills = [16.99, 10.34, 21.01, 23.68, 24.59, 25.29,
-         8.77, 26.88, 15.04, 14.78, 10.27, 35.26]
+         8.77, 26.88, 15.04, 14.78, 10.27, 17.46]
 
 
 # --- Count bills above 15 USD ---
